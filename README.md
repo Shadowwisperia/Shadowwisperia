@@ -7,8 +7,6 @@
 
 - 🔭 I’m currently working on **MIATOLL (Redmi Note 9 pro series)**
 
-- Planned Devices In the future **Lisa (Xiaomi 11 lite 5g NE)**
-
 - 👨‍💻 All of my projects are available at [t.me/romsbysree](t.me/romsbysree)
 
 - 📫 How to reach me **t.me/shadowwisperia**
